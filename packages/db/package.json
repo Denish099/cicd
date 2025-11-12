@@ -1,0 +1,20 @@
+{
+  "name": "db",
+  "type": "module",
+  "private": true,
+  "main": "./index.ts",
+  "exports": {
+    "./client": "./index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "@myorg/env": "*",
+    "prisma": "^6.19.0"
+  }
+}
